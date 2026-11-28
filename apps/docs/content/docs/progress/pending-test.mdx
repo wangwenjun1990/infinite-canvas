@@ -5,6 +5,9 @@ description: 已实现、仍需人工确认的关键场景
 
 # 待测试
 
+- Sub2API 渠道预设：在「设置 → 渠道」中新建渠道，选择 Sub2API 预设，填写 API Key 后拉取模型并选择要添加的模型；确认 Seedance 自动选择内置 Seedance 协议，Grok 图片与视频用途区分正确，生成结果可保存，刷新后渠道与模型仍可用。自定义别名需在渠道内确认用途与调用方式。纯 Web 的 Key 由浏览器保存并直连服务；CLI 模式由本地服务保存和请求，尚未做实际生成联调。
+- Sub2API 公共地址：默认值统一在 `packages/workbench/src/constant/sub2api.ts`；分别确认 Docker 环境变量 `SUB2API_BASE_URL`、Vite 环境变量 `VITE_SUB2API_BASE_URL` 可覆盖默认值，两者同时配置时运行时地址优先；服务根地址无需手动添加 `/v1`。Docker 静态资源路径仍需单独验收。
+
 使用临时工作区和测试素材。画布与插件场景分别在纯 Web 和 CLI 检查。
 
 | 场景 | 操作与通过条件 |

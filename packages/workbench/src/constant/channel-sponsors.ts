@@ -1,3 +1,5 @@
+import { SUB2API_DEFAULT_BASE_URL, SUB2API_CHANNEL_NAME } from "./sub2api";
+
 export type ChannelSponsor = {
     id: string;
     name: string;
@@ -8,6 +10,7 @@ export type ChannelSponsor = {
 };
 
 export const channelSponsors: ChannelSponsor[] = [
+    { id: "sub2api", name: SUB2API_CHANNEL_NAME, description: "统一接入图片、视频和文本模型", baseUrl: SUB2API_DEFAULT_BASE_URL, website: SUB2API_DEFAULT_BASE_URL, logo: "/icons/openai.svg" },
     { id: "kunrouai", name: "坤肉AI", description: "AI 视觉创作与 API 开放平台", baseUrl: "https://api.kunrouai.com", website: "https://kunrouai.com/?utm_source=infinite-canvas", logo: "/sponsors/kunrouai.svg" },
     { id: "apimart", name: "APIMart", description: "低价图片、视频生成 API", baseUrl: "https://api.apimart.ai", website: "https://go.apimart.ai/gh-infinite-canvas", logo: "/sponsors/apimart.png" },
     { id: "atlascloud", name: "Atlas Cloud", description: "全模态 AI 推理平台", baseUrl: "https://api.atlascloud.ai", website: "https://www.atlascloud.ai/zh?utm_source=github&utm_medium=link&utm_campaign=infinite-canvas", logo: "/sponsors/atlascloud.svg" },

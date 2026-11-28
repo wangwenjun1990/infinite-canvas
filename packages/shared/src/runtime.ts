@@ -9,4 +9,6 @@ export type RuntimeConfig = {
      * 百度统计站点 ID。
      */
     ANALYTICS_BAIDU_ID?: string;
+    /** Sub2API platform base URL used by the web channel preset. */
+    SUB2API_BASE_URL?: string;
 };
