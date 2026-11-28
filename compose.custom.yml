@@ -1,0 +1,16 @@
+name: infinite-canvas-custom
+
+services:
+  app:
+    image: infinite-canvas-custom:local
+    pull_policy: never
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: infinite-canvas
+    ports:
+      - "${CANVAS_PORT:-8081}:3000"
+    environment:
+      # 留空时使用 packages/workbench/src/constant/sub2api.ts 的公共默认地址。
+      SUB2API_BASE_URL: ${SUB2API_BASE_URL:-}
+    restart: unless-stopped
