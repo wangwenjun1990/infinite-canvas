@@ -3,4 +3,5 @@
 interface ImportMetaEnv {
     readonly VITE_ANALYTICS_GA4_ID?: string;
     readonly VITE_ANALYTICS_BAIDU_ID?: string;
+    readonly VITE_QUEQIAO_BASE_URL?: string;
 }
