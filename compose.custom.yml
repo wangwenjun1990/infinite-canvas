@@ -9,7 +9,7 @@ services:
       dockerfile: Dockerfile
     container_name: infinite-canvas
     ports:
-      - "${CANVAS_PORT:-8081}:3000"
+      - "${CANVAS_PORT:-127.0.0.1:8081}:3000"
     environment:
       # 留空时使用 packages/workbench/src/constant/queqiao.ts 的公共默认地址。
       QUEQIAO_BASE_URL: ${QUEQIAO_BASE_URL:-}
