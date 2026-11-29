@@ -38,7 +38,7 @@ export function registerBuiltinApplicationActions() {
                         useThemeStore.getState().setTheme(next);
                     }} className={applicationActionClassName} style={style} aria-label={themeTitle} title={themeTitle} /> },
                     { id: "builtin:version", type: "content", title: "查看版本更新", content: <VersionReleaseModal style={style} /> },
-                    { id: "builtin:github", type: "content", title: "GitHub", content: <GitHubLink className="size-7 bg-transparent text-base hover:bg-transparent dark:hover:bg-transparent" style={style} /> },
+                    { id: "builtin:github", type: "content", title: "GitHub", hidden: true, content: <GitHubLink className="size-7 bg-transparent text-base hover:bg-transparent dark:hover:bg-transparent" style={style} /> },
                     ...items,
                     ...(canvasScope ? [
                         { id: "builtin:shortcuts", type: "action" as const, title: "快捷键", icon: <Keyboard className="size-4" />, run: () => hostActions.canvasOpenShortcuts(undefined, ctx.signal) },
